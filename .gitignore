@@ -1,0 +1,11 @@
+# Ignore the Virtual Environment
+.venv/
+venv/
+__pycache__/
+
+# Ignore the Massive AI Models (Too big for GitHub)
+models/*.gguf
+models/*.bin
+
+# Ignore Data files (Optional, keep if you want PDFs on GitHub)
+# data/*.pdf
